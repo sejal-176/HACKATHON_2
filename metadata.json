@@ -1,0 +1,7 @@
+{
+  "name": "Nova - PCOS Risk Companion",
+  "description": "An AI-powered health companion designed to help women assess PCOS risk factors, understand symptoms, and receive personalized wellness guidance using the Gemini API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
